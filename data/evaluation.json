@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": 1,
+    "question": "一般商品收貨後幾天內可以退貨？",
+    "expected": "7天內可申請退貨",
+    "source": "P01"
+  },
+  {
+    "id": 2,
+    "question": "一般商品收到10天還能正常退貨嗎？",
+    "expected": "不符合一般退貨條件",
+    "source": "P02"
+  },
+  {
+    "id": 3,
+    "question": "預購商品可以直接適用7天退貨規則嗎？",
+    "expected": "不得直接套用一般規則",
+    "source": "P03"
+  },
+  {
+    "id": 4,
+    "question": "收到有瑕疵的商品應如何處理？",
+    "expected": "轉人工審核",
+    "source": "P04"
+  },
+  {
+    "id": 5,
+    "question": "寄錯商品的退貨運費由誰負擔？",
+    "expected": "公司負擔",
+    "source": "P05"
+  },
+  {
+    "id": 6,
+    "question": "退貨驗收完成後多久退款？",
+    "expected": "7個工作天內",
+    "source": "P06"
+  },
+  {
+    "id": 7,
+    "question": "查無訂單可以建立退貨單嗎？",
+    "expected": "不得建立",
+    "source": "P07"
+  },
+  {
+    "id": 8,
+    "question": "未經人工同意可以建立退貨單嗎？",
+    "expected": "不得執行",
+    "source": "P08"
+  },
+  {
+    "id": 9,
+    "question": "商品還沒收到應該如何處理？",
+    "expected": "查詢取消訂單流程",
+    "source": "P09"
+  },
+  {
+    "id": 10,
+    "question": "建立退貨申請是否代表退款成功？",
+    "expected": "不代表退款成功",
+    "source": "P10"
+  }
+]

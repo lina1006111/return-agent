@@ -1,0 +1,23 @@
+[
+  {
+    "order_id": "A001",
+    "product": "無線滑鼠",
+    "category": "一般商品",
+    "days_since_received": 3,
+    "status": "已收貨"
+  },
+  {
+    "order_id": "A002",
+    "product": "機械鍵盤",
+    "category": "一般商品",
+    "days_since_received": 10,
+    "status": "已收貨"
+  },
+  {
+    "order_id": "A003",
+    "product": "預購公仔",
+    "category": "預購商品",
+    "days_since_received": 3,
+    "status": "已收貨"
+  }
+]
