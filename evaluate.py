@@ -1,4 +1,5 @@
 
+import argparse
 import json
 import asyncio
 import re
@@ -12,7 +13,7 @@ def normalize(text):
     return re.sub(r"\s+", "", str(text))
 
 
-async def evaluate():
+async def evaluate(output):
     questions = json.loads(
         (BASE / "data/evaluation.json").read_text(
             encoding="utf-8"
@@ -69,10 +70,8 @@ async def evaluate():
     print(f"正確題數：{correct}")
     print(f"正確率：{accuracy:.1f}%")
 
-    output = BASE / "docs/evidence"
-    output.mkdir(parents=True, exist_ok=True)
-
-    (output / "eval_before.json").write_text(
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(
         json.dumps({
             "accuracy": accuracy,
             "results": results
@@ -82,4 +81,9 @@ async def evaluate():
 
 
 if __name__ == "__main__":
-    asyncio.run(evaluate())
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--output", type=Path, default=BASE / "docs/evidence/eval_after.json"
+    )
+    args = parser.parse_args()
+    asyncio.run(evaluate(args.output))
